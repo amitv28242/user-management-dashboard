@@ -94,7 +94,7 @@ user-management-dashboard
 Clone the repository
 
 ```bash
-git clone https://github.com/your-username/user-management-dashboard.git
+git clone https://github.com/amitv28242/user-management-dashboard.git
 ```
 
 Move into the project directory
@@ -332,7 +332,7 @@ git branch -M main
 Add remote repository
 
 ```bash
-git remote add origin https://github.com/your-username/user-management-dashboard.git
+git remote add origin https://github.com/amitv28242/user-management-dashboard.git
 ```
 
 Push to GitHub
@@ -368,15 +368,15 @@ The project can be deployed on:
 
 ## Author
 
-**Boosi Naresh**
+**Amit Verma**
 
-B.Tech - Computer Science Engineering (AI & ML)
+B.Tech - Computer Science Engineering 
 
-Malla Reddy College of Engineering
+Galgotias University
 
-Email: [bushinaresh68@gmail.com](mailto:bushinaresh68@gmail.com)
+Email: [amitv28242@gmail.com](mailto:amitv28242@gmail.com)
 
-Location: Khammam, Telangana
+Location: Noida, Uttar Pradesh
 
 ---
 
